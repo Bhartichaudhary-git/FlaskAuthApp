@@ -1,0 +1,5 @@
+* .bat
+_pyache__/
+instance/
+databse.db
+.env
